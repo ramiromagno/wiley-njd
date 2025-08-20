@@ -40,6 +40,7 @@ contributes:
         - "partials/natbib.tex"
         - "partials/box.tex"
         - "partials/title.tex"
+        - "partials/backmatter.tex"
       format-resources:
         - wiley-njd-v5/WileyNJDv5.cls
         - wiley-njd-v5/LETTERSP.STY
