@@ -353,7 +353,7 @@
 \LoadClass[twoside,fleqn,onecolumn]{article}%
 
 \usepackage{etex}%
-\reserveinserts{28}% included etex package and \reserveinserts{...} to avoid no room for \newinserts, \newcounts or \newskips etc.
+% \reserveinserts{28}% included etex package and \reserveinserts{...} to avoid no room for \newinserts, \newcounts or \newskips etc.
 \RequirePackage{graphicx,multicol}%
 \RequirePackage{multirow}%
 \RequirePackage{cuted}%
@@ -525,7 +525,7 @@ false setoverprint}}
 \setbox\BXbox=\vbox{\hsize=\BXhsize\hsize=\BXhsize\fbox{\vbox{#1}}}%
 \box\BXbox%
 \endgroup}%
-	
+
 \long\def\BXboxfull#1{\begingroup%
 \fboxsep=\BXleftrightskipdimen%
 \fboxrule=\BXRuleThickness\tfboxrule=\BXRuleThickness\bfboxrule=\BXRuleThickness%
@@ -1012,7 +1012,7 @@ BoldItalicFont=UniversLTStd-BoldObl,
 \renewcommand{\rmdefault}{pcr}%%
 \usepackage[defaultmathsizes,italic]{mathastext}
 \BXhsize=170mm%
-\else% %%%%%%%%%%% 
+\else% %%%%%%%%%%%
 \fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi%
 
 %\RequirePackage[not1,notextcomp,lcgreekalpha]{stix}%
@@ -3170,7 +3170,7 @@ BoldItalicFont=UniversLTStd-BoldObl,
     footskip=48.5pt,
     bottom={10.5pt+48.5pt},
     centering]{geometry}
-\else%%%%%%%%%%%%% Courier 
+\else%%%%%%%%%%%%% Courier
 \if@CourierLargeOneCol%
 \setlength\paperwidth{210mm}%
 \setlength\paperheight{276mm}%
@@ -3361,7 +3361,7 @@ BoldItalicFont=UniversLTStd-BoldObl,
     footskip=48.5pt,
     bottom={10.5pt+48.5pt},
     centering]{geometry}
-\else%%%%%%%%%%%%% 
+\else%%%%%%%%%%%%%
 \fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi%
 
 
@@ -3758,55 +3758,55 @@ BoldItalicFont=UniversLTStd-BoldObl,
   \fi%
    \if@font@times
     \@setfontsize\normalsize{10pt}{13pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
    \fi%
    \if@font@ebgaramond
     \@setfontsize\normalsize{10pt}{13pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
       \if@font@utopia
     \@setfontsize\normalsize{10pt}{13pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
       \if@font@century
     \@setfontsize\normalsize{10pt}{13pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
       \if@font@helvetica
     \@setfontsize\normalsize{9pt}{12pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
      \if@font@MinionPro
     \@setfontsize\normalsize{10pt}{13pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
         \if@font@MyriadPro
     \@setfontsize\normalsize{9pt}{12pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
      \if@font@arial
     \@setfontsize\normalsize{9pt}{12pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
        \if@font@univers
     \@setfontsize\normalsize{9pt}{12pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
+   \fi%
        \if@font@courier
     \@setfontsize\normalsize{10pt}{13pt}
-     \else	
+     \else
 %	 \@setfontsize\normalsize{8pt}{11pt}
-   \fi%	
- 
+   \fi%
+
 
   \abovedisplayskip 10\p@ \@plus2\p@ \@minus0\p@
   \abovedisplayshortskip \z@ \@plus3\p@%
@@ -4808,7 +4808,7 @@ BoldItalicFont=UniversLTStd-BoldObl,
 	\else
 	\smalldesign@lato@font
  \fi
- 
+
  \if@large@design
 	\if@font@MinionPro
 	\largedesign@MinionPro@font
@@ -5118,7 +5118,7 @@ Volume\ \@jvol, Article ID\ \@artid, \thepage~pages\par%
 \def\oddhead@titlepage@info{\head@titlepage@def{\@history@dates\hfill}{\@doi}}%
 \def\evenhead@titlepage@info{\oddhead@titlepage@info}%
 
-%\def\oddfoot@titlepage@info{\vbox{\hsize\textwidth{\noindent\rule{\textwidth}{.5pt}\vskip0pt 
+%\def\oddfoot@titlepage@info{\vbox{\hsize\textwidth{\noindent\rule{\textwidth}{.5pt}\vskip0pt
 %{\fontsize{7}{8}\selectfont\bf \hfill \foot@vertbar\quad  {\@FirstPg}\ of\ {\@LastPg}\vskip20pt}}}}%
 %\def\evenfoot@titlepage@info{\oddfoot@titlepage@info}%
 
